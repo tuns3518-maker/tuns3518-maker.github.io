@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tuns3518.breaktime",
+      "sha256_cert_fingerprints": [
+        "EE:9F:C0:B7:DB:91:20:8F:F1:67:79:14:E1:E8:EE:4B:32:38:2C:7B:5D:61:34:31:7B:B6:0D:4E:EC:0D:08:07"
+      ]
+    }
+  }
+]
